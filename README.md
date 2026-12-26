@@ -120,7 +120,7 @@ Running `node scripts/export-report-preview.mjs` generates a three-page PDF, an 
 
 Font sources and usage notes are documented in `public/fonts/SOURCES.md`. The static demo bundles its Chinese font subsets, so its browser preview and sample PDF do not depend on locally installed Chinese fonts.
 
-The report design specification comes from the private [eval-pi-design-system](https://github.com/okht/eval-pi-design-system/tree/main/reports) repository and defines typography, colors, logos, and layout. Adapting report structure and length to each project's evidence remains a planned capability. Current live reports use a deterministic template populated from execution evidence; the three-page customer-service report is a visual demo.
+The report design specification comes from the private [eval-pi-design-system](https://github.com/bycht/eval-pi-design-system/tree/main/reports) repository and defines typography, colors, logos, and layout. Adapting report structure and length to each project's evidence remains a planned capability. Current live reports use a deterministic template populated from execution evidence; the three-page customer-service report is a visual demo.
 
 If you have access to a local checkout of the design system, synchronize and validate the assets:
 

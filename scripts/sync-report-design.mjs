@@ -35,6 +35,6 @@ if (check) {
   if (lock.themeVersion !== theme.version || JSON.stringify(lock.files) !== JSON.stringify(hashes)) throw new Error('Design provenance hashes are stale; sync the resources again.');
 } else {
   const revision = execFileSync('git', ['-C', source, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
-  await writeFile(path.join(app, 'src/design-system/source.json'), JSON.stringify({ repository: 'https://github.com/okht/eval-pi-design-system', revision, themeVersion: theme.version, files: hashes }, null, 2) + '\n');
+  await writeFile(path.join(app, 'src/design-system/source.json'), JSON.stringify({ repository: 'https://github.com/bycht/eval-pi-design-system', revision, themeVersion: theme.version, files: hashes }, null, 2) + '\n');
 }
 console.log(check ? 'Report styles, manifest and font assets match the design system.' : 'Synced report design into local application assets.');
